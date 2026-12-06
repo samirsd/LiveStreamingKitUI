@@ -33,7 +33,7 @@ let package = Package(
     dependencies: [
         useLocalDependencies ?
             .package(path: "../LiveStreamingKit") :
-            .package(url: "https://github.com/samirsd/LiveStreamingKit.git", revision: "3323bd926011a4dd085301420d7563e310cfb5ce"),
+            .package(url: "https://github.com/samirsd/LiveStreamingKit.git", revision: "a9505ed119f43b90fe1f58d08ba878e869ec7da9"),
         useLocalDependencies ?
             .package(path: "../LoggingKit") :
             .package(url: "https://github.com/samirsd/LoggingKit.git", from: "1.0.11"),
